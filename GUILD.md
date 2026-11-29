@@ -1,17 +1,14 @@
 # Lộ trình học LSTM/AI cho điều khiển (ANN → RNN → LSTM → ứng dụng)
 
 > **Dành cho:** Nguyễn Tuấn Khanh, sinh viên năm 3 Tự động hóa  
-> **Cập nhật:** 28/11/2026
 
 ---
 
 ## 0. Nguyên tắc và giả định
 
-* **Quỹ thời gian giả định:** 8–10 giờ/tuần, tổng 26 tuần (khoảng 6 tháng). Nếu em có ít hoặc nhiều thời gian hơn thì kéo giãn hoặc nén các giai đoạn, giữ nguyên thứ tự.
 * **Quy tắc học:** Mỗi chủ đề đi theo vòng **hiểu ý tưởng → tự code → ghi chú bằng lời của mình**. Không có sản phẩm code thì coi như chưa học xong.
 * **Sản phẩm hàng tuần:** Mỗi tuần có một sản phẩm nhỏ (notebook chạy được, một hình vẽ, một trang ghi chú). Tất cả đẩy lên một repo GitHub riêng của em. Sau 6 tháng đó chính là hồ sơ năng lực.
 * **Mức độ hiểu:** Không cần hiểu hoàn toàn ngay lập tức. Mục tiêu từng giai đoạn là tự giải thích được và tự code được, phần hiểu sâu sẽ đến dần khi làm nghiên cứu.
-* **Tính linh hoạt:** Lộ trình này là khung chính, không phải bản án. Sau khi gặp anh trong lab, em điều chỉnh Giai đoạn 4–5 theo thiết bị và đề tài thật của lab (xem mục 9).
 
 ---
 
